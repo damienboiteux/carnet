@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Le Carnet Gourmand : découvrez nos recettes et partagez vos avis.">
+  <title>Le Carnet Gourmand — Pâtes crémeuses au citron</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">🍲</span>
+        <div>
+          <p class="brand-name">Le Carnet Gourmand</p>
+          <p class="brand-subtitle">Avis des lecteurs</p>
+        </div>
+      </div>
+      <span class="header-note">Une recette, vos avis</span>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div class="content-grid">
+      <section class="card recipe-card" aria-labelledby="recipe-title">
+        <h1 id="recipe-title">Pâtes crémeuses au citron</h1>
+        <p class="intro">Laissez votre avis sur cette recette grâce au formulaire ci-contre.</p>
+
+        <div class="recipe-panel">
+          <h2>Ingrédients</h2>
+          <ul>
+            <li>Pâtes</li>
+            <li>Crème</li>
+            <li>Citron</li>
+            <li>Parmesan</li>
+          </ul>
+
+          <h2>Préparation</h2>
+          <ol>
+            <li>Cuire les pâtes.</li>
+            <li>Mélanger la crème et le citron.</li>
+            <li>Ajouter le parmesan.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="card comments-card" aria-label="Espace commentaires">
+        <form id="comment-form" novalidate>
+          <h2>Laisser un commentaire</h2>
+
+          <div class="form-field">
+            <label for="author">Votre nom</label>
+            <input
+              type="text"
+              id="author"
+              name="author"
+              placeholder="Ex : Léa"
+              autocomplete="name"
+              aria-describedby="author-help"
+              required
+            >
+            <small id="author-help" class="field-help">Minimum 2 caractères</small>
+          </div>
+
+          <div class="form-field">
+            <label for="comment-text">Votre commentaire</label>
+            <textarea
+              id="comment-text"
+              name="comment"
+              rows="4"
+              placeholder="Votre avis sur la recette..."
+              aria-describedby="comment-help"
+              required
+            ></textarea>
+            <small id="comment-help" class="field-help">Minimum 10 caractères</small>
+          </div>
+
+          <button class="publish-button" type="submit">Publier</button>
+          <p id="form-message" class="form-message" role="alert" aria-live="polite" hidden></p>
+        </form>
+
+        <section class="comments-section" aria-labelledby="comments-title">
+          <h2 id="comments-title">Commentaires</h2>
+          <div id="comments-list" class="comments-list" aria-live="polite">
+            <article class="comment-item">
+              <h3 class="comment-author">Téo</h3>
+              <p class="comment-content">Superbe recette !</p>
+              <button class="delete-button" type="button" aria-label="Supprimer le commentaire de Téo">🗑️ Supprimer</button>
+            </article>
+
+            <article class="comment-item">
+              <h3 class="comment-author">Léa</h3>
+              <p class="comment-content">Test de commentaire</p>
+              <button class="delete-button" type="button" aria-label="Supprimer le commentaire de Léa">🗑️ Supprimer</button>
+            </article>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Devoir JavaScript — Frontend</p>
+  </footer>
+</body>
+</html>

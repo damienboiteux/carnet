@@ -1,0 +1,316 @@
+/* ==============================
+   Le Carnet Gourmand
+   Feuille de styles principale
+   ============================== */
+
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #111827;
+  background: #f6f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #f6f7fb;
+  color: #111827;
+  font-size: 14px;
+}
+
+.site-header {
+  background: #f6f7fb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header-content {
+  max-width: 1050px;
+  min-height: 64px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 50%;
+  font-size: 20px;
+}
+
+.brand-name,
+.brand-subtitle,
+.header-note,
+.site-footer p {
+  margin: 0;
+}
+
+.brand-name {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.brand-subtitle,
+.header-note,
+.site-footer {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.card {
+  min-width: 0;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+}
+
+.recipe-card h1 {
+  margin: 8px 0 12px;
+  font-size: 22px;
+  line-height: 1.3;
+  font-weight: 700;
+}
+
+.intro {
+  margin: 0 0 16px;
+  color: #6b7280;
+  line-height: 1.5;
+}
+
+.recipe-panel {
+  padding: 14px;
+  background: #fafafa;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.recipe-panel h2 {
+  margin: 8px 0 10px;
+  font-size: 16px;
+}
+
+.recipe-panel ul,
+.recipe-panel ol {
+  margin: 0 0 16px;
+  padding-left: 20px;
+  line-height: 1.45;
+}
+
+.recipe-panel ol:last-child {
+  margin-bottom: 4px;
+}
+
+.comments-card h2 {
+  margin: 8px 0 12px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.form-field {
+  margin-bottom: 14px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.form-field input,
+.form-field textarea {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  color: #111827;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 13px;
+}
+
+.form-field input {
+  min-height: 40px;
+}
+
+.form-field textarea {
+  min-height: 66px;
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field textarea:focus {
+  outline: 2px solid #93c5fd;
+  outline-offset: 1px;
+  border-color: #2563eb;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+  color: #9ca3af;
+}
+
+.field-help {
+  display: block;
+  margin-top: 8px;
+  color: #6b7280;
+  font-size: 11px;
+}
+
+.publish-button {
+  width: 100%;
+  padding: 10px 14px;
+  color: #ffffff;
+  background: #2563eb;
+  border: 0;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.publish-button:hover {
+  background: #1d4ed8;
+}
+
+.publish-button:focus-visible,
+.delete-button:focus-visible {
+  outline: 2px solid #111827;
+  outline-offset: 3px;
+}
+
+.form-message {
+  margin: 8px 0 0;
+  padding: 8px 10px;
+  color: #dc2626;
+  background: #fee2e2;
+  border-radius: 9px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.comments-section {
+  margin-top: 16px;
+}
+
+.comments-section h2 {
+  margin-bottom: 10px;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.comment-item {
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.comment-author {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.comment-content {
+  margin: 0 0 12px;
+  color: #374151;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.delete-button {
+  padding: 6px 10px;
+  color: #dc2626;
+  background: transparent;
+  border: 0;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #fee2e2;
+}
+
+.site-footer {
+  margin-top: 0;
+  padding: 16px;
+  text-align: center;
+  border-top: 1px solid #e5e7eb;
+}
+
+@media (max-width: 900px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe-card {
+    order: 0;
+  }
+
+  .comments-card {
+    order: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-container {
+    padding: 12px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+
+  .recipe-card h1 {
+    font-size: 20px;
+  }
+
+  .header-note {
+    display: none;
+  }
+}
